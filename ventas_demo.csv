@@ -1,0 +1,13 @@
+﻿Fecha,Producto,Categoria,Cantidad,Precio_unitario,Importe,Sucursal
+2026-01-05,Cuaderno,Utiles,12,8.5,102,Lima
+2026-01-08,Lapicero,Utiles,30,2.0,60,Lima
+2026-01-12,Mochila,Accesorios,4,55.0,220,Callao
+2026-02-02,Cuaderno,Utiles,15,8.5,127.5,Callao
+2026-02-10,Regla,Utiles,20,1.5,30,Lima
+2026-02-14,Mochila,Accesorios,3,55.0,165,Lima
+2026-03-03,Lapicero,Utiles,40,2.0,80,Callao
+2026-03-11,Calculadora,Tecnologia,2,75.0,150,Lima
+2026-03-18,Cuaderno,Utiles,10,8.5,85,Lima
+2026-03-22,Mochila,Accesorios,5,55.0,275,Callao
+2026-04-04,Calculadora,Tecnologia,3,75.0,225,Callao
+2026-04-16,Lapicero,Utiles,25,2.0,50,Lima
