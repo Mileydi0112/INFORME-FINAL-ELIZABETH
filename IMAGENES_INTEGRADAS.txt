@@ -1,0 +1,9 @@
+IMÁGENES INTEGRADAS EN EL HTML
+
+Esta versión contiene las ilustraciones SVG dentro del propio código HTML (data URI).
+Por eso, las imágenes de portada y de cada unidad no dependen de que GitHub encuentre
+la carpeta assets. Puedes subir index.html, unidad1.html, unidad2.html, unidad3.html,
+unidad4.html y dashboard.html junto con styles.css, script.js, datos/ y notebook/.
+
+IMPORTANTE: para reemplazar la versión anterior en GitHub, sube los archivos extraídos
+y conserva la estructura de carpetas datos/ y notebook/.
